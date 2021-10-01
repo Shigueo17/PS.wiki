@@ -36,5 +36,5 @@ O caso de uso é encerrado.
 
 * Fluxos alternativos
 
-> Veículos não disponíveis para agendamento
-> Locais e horários não disponíveis para retirada do veículo 
+> 1. Veículos não disponíveis para agendamento
+> 2. Locais e horários não disponíveis para retirada do veículo 
